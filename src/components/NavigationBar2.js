@@ -90,7 +90,7 @@ const Nav = () => {
             onClick={toggleMenu}
             offset={offsetValue}
           >
-            건강검진센터
+            구리 건강검진센터
           </Link>
         </li>
         <li>

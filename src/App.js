@@ -43,7 +43,7 @@ const App = () => {
 
   const isMobile = window.innerWidth <= 1024;
   
-  const imageurl3 = "/images/popup/a.jpg";
+  const imageurl4 = "/images/popup/a.png";
   const imageurl1 = "/images/popup/e.webp";
   const imageurl7 = "/images/popup/d.jpg";
   const imageurl8 = "/images/popup/e.png";
@@ -59,7 +59,7 @@ const App = () => {
         <>
         <div>
           <PopupGroup
-            images={[imageurl3, imageurl8, imageurl7, imageurl1]}
+            images={[imageurl4, imageurl8, imageurl7, imageurl1]}
             width={360 * ratio}
             height={500 * ratio}
             gap={20}
@@ -100,7 +100,7 @@ const App = () => {
             }}
           >
             <img
-              src={imageurl3}
+              src={imageurl4}
               alt=""
               style={{
                 width: "100%",

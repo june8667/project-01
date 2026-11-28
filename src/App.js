@@ -43,9 +43,9 @@ const App = () => {
 
   const isMobile = window.innerWidth <= 1024;
   
-  const imageurl4 = "/images/popup/a.png";
-  const imageurl1 = "/images/popup/e.webp";
-  const imageurl7 = "/images/popup/d.jpg";
+  const imageurl1 = "/images/popup/a.png";
+  const imageurl7 = "/images/popup/3.png";
+  const imageurl4 = "/images/popup/d.jpg";
   const imageurl8 = "/images/popup/e.png";
 
 
